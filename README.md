@@ -3,7 +3,7 @@
 **An AI-assisted new-patient intake workflow for a solo psychiatric nurse practitioner (NP).**
 *Rules first. AI second. The NP decides.*
 
-[2-page case study (PDF)](https://swan1046.github.io/Psych-NP-Intake-Case-Study-Britta-Swanson.pdf) · [Portfolio](https://swan1046.github.io) · [Workflow file](workflow/)
+[2-page case study (PDF)](docs/Psych-NP-Intake-Case-Study-Britta-Swanson.pdf) · [Portfolio](https://swan1046.github.io) · [Workflow file](workflow/)
 
 > **Working MVP · synthetic data only · not for clinical use.** Built as a term project for the M.S. in AI in Business at Arizona State University's W. P. Carey School of Business (Fall 2026). The practice ("Desert Bloom Psychiatric Care"), the patients, the insurance plans and the payer table are all fictional. No real patient data was used, and none should be until the HIPAA conditions in section 8 are met. If you are in crisis, call or text 988 or call 911.
 
